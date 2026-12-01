@@ -4,7 +4,34 @@
 
 ### [Version 1.19 | Minecraft 1.21.1]
 
-#### [Version 1.19.0 - Elytrian Passenger Fixes and Flight Changes](https://github.com/ChromexUnderscore/OriginsTweaks/releases/tag/1.19.1)
+#### [Version 1.19.2 - Performance Fix and Removal of AI Generated Contributions](https://github.com/ChromexUnderscore/OriginsTweaks/releases/tag/1.19.2)
+
+**Gameplay Changes**
+
++ Elytrian:
+	+ ``Companion Mounting``:
+		+ Removed Mixins for custom passenger rendering since it contained code which turned out to be almost fully AI Generated / Vibecoded, the contributor wishes to stay anonymous.
++ Merling
+	+ ``Body Moisture``:
+		+ Reduced Conduit Searching Radius from ``32`` to ``8`` blocks, greatly improving performance. (Thank you @Zardexd for the Bug Report!)
+
+**Technical Changes**
+
++ Bumped Version to ``1.19.2``.
++ Added Alt-Text to the Badges shown in ``README.md``.
++ Edited Origin Descriptions in ``README.md`` and ``wiki.md`` for better understanding, and added some undocumented changes from prior updates.
++ Added a notice about the Removal of AI Generated Contributions to ``README.md``.
++ Updated ``CODE_OF_CONDUCT.md`` to reflect future rejection of LLM Generated Code or Translations.
+
+**Dependencies**
+
++ Minecraft 1.21.1
++ Origins Mod [1.13.0-pre.4](https://modrinth.com/mod/origins/version/1.13.0-pre.4+mc.1.21.1)
++ Latest Version of [Fabric API](https://modrinth.com/mod/fabric-api) for MC 1.21.1
++ Latest Version of [Origins: Dietary Delights](https://modrinth.com/datapack/origins-dietary-delights) for MC 1.21.1
+
+
+#### [Version 1.19.1 - Elytrian Passenger Fixes and Flight Changes](https://github.com/ChromexUnderscore/OriginsTweaks/releases/tag/1.19.1)
 
 **Gameplay Changes**
 
@@ -43,7 +70,7 @@
 		+ Ambient Sounds will no longer play in the Deep Dark.
 + Arachnid:
 	+ ``Master of Webs``:
-		+ Instead of only shown if not full, the Silk Bar now shows when a grappleable block is in reach, hides otherwise.
+		+ The Silk Bar now shows when a grappleable block is in reach or the bar is not full, hides otherwise.
 		+ Cobweb recipe now shows in recipe book if the player's origin is Arachnid.
 + Elytrian:
 	+ ``Gift of the Skies``
@@ -378,7 +405,7 @@ Technical Changes
 + Feline:
 	+ Fixed Claws ability ignoring armor by changing the modifier from ``set_total`` to ``add_base_early``.
 + Merling:
-	+ ``Body Moisture`` now prevents oxigen depletion instead of applying a waterbreathing effect.
+	+ ``Body Moisture`` now prevents oxygen depletion instead of applying a waterbreathing effect.
 + Enderian:
 	+ ``Ender Body``'s Projectle dodge no longer teleports into fluids.
 + Temporarily replaced Keybind variables with strings due to the origins 1.13.0 alpha 4 breaking keybind badges. 

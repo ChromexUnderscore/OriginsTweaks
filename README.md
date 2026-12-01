@@ -2,13 +2,13 @@
 
 An [Origins Mod](https://modrinth.com/mod/origins) addon that overhauls the Default Origins and adds new abilities.
 
-<a href="https://modrinth.com/mod/originstweaks"><img src="https://img.shields.io/badge/Available_on-Modrinth-%2300AF5C?logo=modrinth&logoColor=%2300AF5C"></a>
-<a href="https://github.com/ChromexUnderscore/OriginsTweaks"><img src="https://img.shields.io/badge/Available_on-GitHub-%23181717?logo=github&logoColor=%23181717"></a>
+<a href="https://modrinth.com/mod/originstweaks"><img alt= "Available on Modrinth" src="https://img.shields.io/badge/Available_on-Modrinth-%2300AF5C?logo=modrinth&logoColor=%2300AF5C"></a>
+<a href="https://github.com/ChromexUnderscore/OriginsTweaks"><img alt= "Available on GitHub" src="https://img.shields.io/badge/Available_on-GitHub-%23181717?logo=github&logoColor=%23181717"></a>
 
 ### Required Mods
-<a href="https://modrinth.com/mod/fabric-api"><img src="https://img.shields.io/badge/Fabric API-peru"></a>
-<a href="https://modrinth.com/mod/origins"><img src="https://img.shields.io/badge/Origins-turquoise"></a>
-<a href="https://modrinth.com/datapack/origins-dietary-delights"><img src="https://img.shields.io/badge/Overgrown's%20Origins%3A%20Dietary%20Delight-green"></a>
+<a href="https://modrinth.com/mod/fabric-api"><img alt= "Fabric API" src="https://img.shields.io/badge/Fabric API-peru"></a>
+<a href="https://modrinth.com/mod/origins"><img alt= "Origins" src="https://img.shields.io/badge/Origins-turquoise"></a>
+<a href="https://modrinth.com/datapack/origins-dietary-delights"><img alt= "Overgrown's Origins: Dietary Delight" src="https://img.shields.io/badge/Overgrown's%20Origins%3A%20Dietary%20Delight-green"></a>
 
 ## Changes and Additions
 
@@ -18,14 +18,14 @@ For detailed changes to Abilities from the Origins Mod and New Abilities added b
 
 <details><summary>Avian</summary>
 
-+ Avians can tame animals, and some animals will automatically trust them.
-+ When harvesting crops with a hoe, they can drop more items.
++ Avians can tame animals, and certain animals will automatically trust them.
++ Harvesting crops with a hoe will drop more items.
   + Not Available in 1.20.1.
-+ Avians can receive golden variants of crops.
++ Avians have a chance to harvest golden variants of crops.
 + Glistering Melons can be eaten.
   + Not Available in 1.20.1.
   
-+ Avians can toggle Slow Falling on or off.
++ Slow Falling can be toggled.
 
 </details>
 
@@ -42,11 +42,11 @@ For detailed changes to Abilities from the Origins Mod and New Abilities added b
 
 <details><summary>Elytrian</summary>
 
-+ Elytrians can choose different visual styles for their elytra.
++ Elytrians can choose different render methods for their elytra (Vanilla, Custom or Invisible).
 + They can ascend while gliding, which consumes stamina.
-+ Elytrians can wear any armor, but Heavy Armor reduces or prevents the ascend ability and costs more stamina.
-+ Gliding now grants a stacking damage multiplier relative to flight velocity.
-+ Players can right-click a sneaking Elytrian to fly with them.
++ Elytrians can wear any armor, but Heavier Armor reduces or prevents the ascend ability and costs more stamina.
++ Gliding now also provides a +50% damage boost to ranged attacks.
++ Players can right-click an Elytrian to ride and fly with them.
   + Ability contributed by AnimGoated.
 
 </details>
@@ -62,16 +62,15 @@ For detailed changes to Abilities from the Origins Mod and New Abilities added b
 
 <details><summary>Feline</summary>
 
-+ Feline can deal alternating attacks with offhand claws if the offhand is empty but they need to be sharpened using blocks in this order:
++ Felines can deal alternating attacks with their claws if the offhand is empty, but they need to be sharpened using blocks in this order:
   - Logs or wool
   - Smooth stone, Polished stones
   - Iron blocks
   - Diamond blocks
-+ Felines can charge a high jump by sneaking.
++ Felines can charge a high jump using a keybind.
 + Felines break stone 50% slower.
-  + Some tough stone types cannot be broken.
-  + This can be worked around using strength or efficiency.
-+ Food made from Fish provides more hunger and saturation to Felines.
+  + Some tough stone types cannot be broken without the strength potions or efficiency enchantments.
++ Food made from Fish provides more hunger and saturation points to Felines.
 + Felines can toggle Night Vision on or off.
 
 </details>
@@ -79,8 +78,8 @@ For detailed changes to Abilities from the Origins Mod and New Abilities added b
 <details><summary>Enderian</summary>
 
 + Enderians have increased height and reach.
-+ Enderians will dodge incoming projectiles.
-+ Teleporting with an ender pearl grants an invincibility window against suffocation.
++ Enderians will dodge incoming projectiles on a cooldown.
++ Teleporting with an ender pearl grants a brief invincibility window against suffocation.
 + Enderians can use Silk Touch on blocks if they are not holding any tools.
   + Not Available in 1.20.1.
 
@@ -100,7 +99,7 @@ For detailed changes to Abilities from the Origins Mod and New Abilities added b
 
 + Blazeborn can set themselves on fire.
   + While on fire, they can light Campfires, Furnaces, and Brewing Stands.
-  + In addition to a 25% damage increase, hitting targets causes them to burn for 6 seconds.
+  + In addition to a 25% damage increase, striking targets causes them to burn for 6 seconds.
 + Blazeborn move slightly faster in lava, have better vision, and can swim when submerged.
 + Blazeborn can shoot a burst of 3 Fireballs.
 
@@ -129,10 +128,6 @@ OriginsTweaks currently offers translations for following Languages:
   + German
 + Proofreading Required (Reach out on [Discord](#bugs-suggestions--contribution))
   + Russian
-+ Joke Languages:
-    + Shakespearean English
-    + Pirate Speak
-    + LOLCAT
 
 ## Built-in Mod Compat
 
@@ -149,4 +144,6 @@ Want to help develop OriginsTweaks or add translations?
 
 Have other questions?
 
-[Join OriginsTweaks on Discord](https://discord.gg/Su7tqDmUTu) | [Open an Issue on GitHub](https://github.com/ChromexUnderscore/OriginsTweaks/issues) | [Translate on Crowdin](https://crowdin.com/project/originstweaks)
+[Join OriginsTweaks on Discord](https://discord.gg/Su7tqDmUTu) | [Open an Issue on GitHub](https://github.com/ChromexUnderscore/OriginsTweaks/issues)
+
+*Note: Any known previous Contributions containing AI generated (Large Language Models or similar tools) code or translations have been fully removed or replaced since OriginsTweaks v1.19.2; any future content found to contain generated content will be rejected without review.*

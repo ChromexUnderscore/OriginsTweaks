@@ -68,7 +68,7 @@ The Arachnid origin grants players spider-like abilities, allowing them to climb
 - Use the **Webshot** Ability to quickly traverse difficult terrain or cycle in and out of combat.
 - Take advantage of your size to navigate tight spaces to avoid enemies.
 - Switch between **Climbing** and **Venom** abilities depending on the situation.
-    - Toggling off **Climbing** can be helpful to not get stuck in narrow spaces such as doorways.
+    - Toggling off **Climbing** can be helpful to not get slowed down in narrow spaces such as doorways.
 - Craft cobwebs for traps, mob farms or to decorate your builds.
 
 
@@ -85,12 +85,12 @@ The Avian origin provides players with quality of life traits such as faster mov
 - Activate with the **[Primary] Key** to tame certain animals.
     - **Cooldown**: 20 minutes.
     - **Tameable Animals**: Wolves, Cats, Parrots, Horses, Donkeys, Mules, Llamas.
-- Some Animals can't be tamed, but have a "trust" mechanic.
-    - Trusting animals won't run from the Avian and will aid the Avian in combat.
+- Some Animals can't be tamed, but have a "trust" mechanic in Vanilla Minecraft.
+    - Trusting animals won't run from the Avian and will sometimes aid the Avian in combat.
     - **Trusting Animals**: Axolotls, Foxes, Ocelots.
 
 ### Green Thumb [OT]
-- Harvesting crops with a hoe gives bonus item drops, which stacks with Fortune Enchantments.
+- Harvesting crops with a hoe yields bonus item drops, which stacks with Fortune Enchantments.
     - Crops also have a 50% chance to drop golden variants, including **Glistering Melons**.
 - **Glistering Melons** are edible and restore **6 Hunger Points** and **4 Saturation Points**.
 
@@ -111,20 +111,20 @@ The Avian origin provides players with quality of life traits such as faster mov
 - Whenever you wake up in the morning, you will lay an egg.
 
 ## Playstyle Tips
-- Activate the **Featherweight** ability for slow falling while exploring, and deactivate it to enable falling Critical Hits in combat or navigate tight spaces.
+- Activate the **Featherweight** ability for slow falling while exploring, and deactivate it to enable falling Critical Hits in combat or fall faster.
 - Use **Animal Friendship** to tame animals without the need of the right item.
 - Craft a hoe to increase your crop yield and gain easy access to golden variants via the **Green Thumb** Ability.
 - Use **Glistering Melons** as a reliable food option during exploration or combat.
 
 # Blazeborn
 
-The Blazeborn origin grants players fire-based abilities, making them formidable in combat and resistant to heat. This origin rewards aggressive playstyles and players who don't mind dangerous environments such as the nether.
+The Blazeborn origin grants players fire-based abilities, making them formidable in combat and resistant to fire. This origin rewards aggressive playstyles and players who don't mind dangerous environments such as the nether.
 
 ## Abilities
 
 ### Burning Wrath [C]
 - Activate with the **[Primary] Key** to engulf yourself in flames for **30 seconds**.
-    - Light **Campfires**, fuel **Furnaces**, and **Brewing Stands** while on fire.
+    - Light **Campfires**, fuel **Furnaces** and **Brewing Stands** while on fire.
     - Gain a **+25% Damage Bonus** and set enemies on fire for **6 seconds** with melee hits.
     - **Cooldown**: 60 seconds.
 
@@ -149,8 +149,8 @@ The Blazeborn origin grants players fire-based abilities, making them formidable
     - You may find a new enchantment called "Water Protection", one piece of equipment with the highest level will suffice to negate water DoT.
 
 ## Playstyle Tips
-- Use **Burning Wrath** to improve damage output during combat or use utility blocks without fuel.
-- Take advantage of **Fire Immunity** to navigate lava-filled areas with ease.
+- Use **Burning Wrath** to improve damage output during combat or use crafting stations without the need to fuel them.
+- Take advantage of **Fire Immunity** to navigate lava and fire with ease.
 - Use **Firecharged Projectile** to attack enemies from a distance; especially useful in open spaces.
 - Be mindful of the cooldowns to time your abilities effectively during combat.
 
@@ -161,13 +161,12 @@ The Elytrian origin grants players flight-related abilities, making them masters
 ## Abilities
 
 ### Gift of the Skies [C]
-- Press the **[Primary] Key** to ascend upwards using **25 Stamina**.
+- Press the **[Primary] Key** to ascend upwards while gliding, exhausting **25 Stamina**.
 - Max Stamina: **600**.
-    - Rest while gliding, on the ground, sleep or respawn to refill stamina.
-- Wearing **13+ Armor** weakens the ability and increases stamina costs:
-    - +50 Stamina for launching.
-    - +25 Stamina for ascending.
-    - **20+ Armor** disables launching and ascending entirely.
+    - Rest while gliding, on the ground, sleep or respawn to regenerate stamina.
+- Wearing **> 13 points of Armor** weakens the ability and doubles stamina cost of ascend
+    - **> 20 points of Armor** disables launching and ascending entirely.
+    - *Note: Each Icon on the Armor bar is worth 2 Armor Points, check your Armor Tooltips for the exact amount of Armor Points applied.*
 
 ### Companion Mounting [OT]
 - Other players can **right-click a sneaking Elytrian** to mount them.
@@ -205,7 +204,7 @@ The Elytrian origin grants players flight-related abilities, making them masters
 
 # Enderian
 
-The Enderian origin grants players abilities inspired by the Endermen, granting teleportation, evasion , and unique physical traits. This origin is ideal for players who enjoy mobility and outmaneuvering the enemy.
+The Enderian origin grants players abilities inspired by the Endermen, granting teleportation, evasion and unique physical traits. This origin is ideal for players who enjoy high mobility and outmaneuvering the enemy.
 
 ## Abilities
 
@@ -228,10 +227,10 @@ The Enderian origin grants players abilities inspired by the Endermen, granting 
     - You cannot eat pumpkin-based foods and Players wearing a Pumpkin Helmet are invisible to you.
 
 ## Playstyle Tips
-- Use **Teleportation** to navigate challenging terrain or escape dangerous situations via free enderpearls.
+- Use **Teleportation** to navigate challenging terrain or escape dangerous situations via enderpearls.
 - Take advantage of your **increased height and reach** to interact with blocks or attack mobs that are out of reach for other origins.
-- Time the cooldown of your **Projectile Dodge** ability to avoid incoming ranged attacks. and catch your enemy off-guard.
-- Be mindful of your taller stature when navigating tight spaces or structures with low ceilings.
+- Time the cooldown of your **Projectile Dodge** ability to avoid incoming ranged attacks and catch your enemy off-guard.
+- Be mindful of your height when navigating tight spaces or structures with low ceilings.
 
 
 # Feline
@@ -276,18 +275,17 @@ The Feline origin grants players cat-like traits, enhanced agility and extra com
 - Activate or deactivate Night Vision using the **[Secondary] Key**.
 
 ## Playstyle Tips
-- Use **Natural Hunter** to deal damage with rapid melee strikes and keep your enemies at bay with knockback effects.
-- Resharpen your claws by sharpening them on the appropriate blocks; Wood / Wool -> Polished Stone -> Iron Block -> Diamond Block.
-- Prioritize fish-based food for a longer lasting meal.
+- Use **Natural Hunter** to deal damage with rapid melee strikes.
+- Resharpen your claws by using the following blocks in order; Logs / Wool -> Polished Stones -> Iron Block -> Diamond Block.
+- Prioritize fish-based food for a longer lasting hunger bar.
 - Take advantage of the **Acrobatic Leap** to navigate terrain, jump gaps or escape combat situations.
-- Strategically lure creepers into a group of enemies and provoke them into exploding.
 - Be mindful of your **Weak Arms** when mining and focus on gathering resources that don't require breaking tough stone blocks.
     - Use a Pickaxe enchanted with Efficiency or use Strength Potions to cancel the effects of **Weak Arms**.
 
 
 # Merling
 
-The Merling origin grants players aquatic abilities, making them masters of underwater exploration and combat. This origin is ideal for players who enjoy a good challenge in the ocean.
+The Merling origin grants players aquatic abilities, making them masters of underwater exploration and combat. This origin is ideal for players who enjoy a challenge or want to build underwater.
 
 ## Abilities
 
@@ -298,9 +296,9 @@ The Merling origin grants players aquatic abilities, making them masters of unde
     - Regain Moisture by:
         - Jumping in water.
         - Sitting in a water cauldron.
-        - Drinking a potion or bottle of water (**+60 Units** / * 1min per bottle).
+        - Drinking a potion or bottle of water (**+60 Units** / 1min per bottle).
     - **Conduit Power** works out of water, extends Moisture duration and delays drying out:
-        - Lasts **5 minutes** when near an activated underwater conduit.
+        - Lasts **5 minutes** after being near an activated conduit.
         - Prevents the Body Moisture Bar from expiring while active.
 
 ### Aquadynamic [OT]
@@ -325,15 +323,15 @@ The Merling origin grants players aquatic abilities, making them masters of unde
 
 ### Aquatic [C]
 - The Merling's **natural spawn point** is in ocean biomes.
-- They are part of Aquatic group, so they take more damage from the Impaling Enchantment. 
+- They are part of the Aquatic entity group, so they take more damage from the Impaling Enchantment.
 
 ## Playstyle Tips
 - Keep an eye on your **Body Moisture Bar** and plan your exploration around water sources.
-- Carry bottles of water as a backup to quickly refill your Moisture Bar when away from water sources.
+- Carry bottles of water or a water bucket as a backup to quickly refill your Moisture Bar when away from water sources.
 - Use your aquatic abilities to explore ocean monuments, shipwrecks, and other underwater structures effectively.
-- Craft a Trident for underwater combat without the need to farm Drowneds.
+- Craft a Trident for underwater combat without the need to farm Drowned.
 - Use the **Fins Ability** to quickly move through bodies of water.
-- Combine **Depth Strider** enchantments with your **Fins Ability** for unparalleled swim speeds.
+- Combine **Depth Strider** enchantments with your **Fins Ability** for higher swim speeds.
 - Use **Conduit Power** to massively extend your safe time out of water.
 
 
@@ -346,8 +344,8 @@ The Phantom origin grants players ghostly abilities, allowing them to phase thro
 ### Soulbound [OT]
 - Introduces a **Soul Energy Bar** required for certain abilities:
     - **100 Units** of Soul Energy regenerate over **50 seconds**.
-    - Gain additional Soul Energy when near **Soulfire**.
-    - Recharge Soul Energy by killing enemies based on their max health:
+    - Gain Soul Energy when near **Soulfire** and related blocks.
+    - Gain additional Soul Energy by killing enemies based on their max health:
         - **0.5 - 5 Hearts**: +5 Soul Energy.
         - **5.5 - 10 Hearts**: +25 Soul Energy.
         - **10.5 - 50 Health**: +50 Soul Energy.
@@ -359,7 +357,7 @@ The Phantom origin grants players ghostly abilities, allowing them to phase thro
 
 ### Phase [C]
 - Smoothly phase through blocks without stopping at each layer:
-    - **Partial Phasing** restricts sprinting, swimming, and elytra flight.
+    - **Partial Phasing** restricts sprinting, swimming and elytra flight.
     - **Full Phasing** additionally prevents attacking and interacting with blocks.
 - Consumes **1.5 Soul Energy per second**.
 
@@ -370,14 +368,14 @@ The Phantom origin grants players ghostly abilities, allowing them to phase thro
     - **Cooldown**: 2 Minutes.
 
 ### Aurophobia [C]
-- Phantoms are repelled by gold:
+- Phantoms are repelled by gold.
     - Cannot eat **Golden Apples**, **Enchanted Golden Apples**, or **Golden Carrots**.
     - Cannot wear **Golden Armor**.
     - **Golden Tools** prevent mining and block interactions.
     - Cannot phase through **blocks made of pure gold**.
 
 ### Photoallergic [U]
-- You begin to burn in daylight if you are not invisible.
+- You begin to burn in daylight if you are not in phantom form.
 
 ### Translucent [U]
 - Your skin is translucent.
@@ -415,4 +413,4 @@ The Shulk origin grants players abilities inspired by Shulkers, adding abilities
 ## Playstyle Tips
 - Safeguard all your important items in your Shulker Inventory, which persists through death.
 - Build Armor via **Sturdy Skin** to absorb damage and maintain a strong defense in combat.
-- Use your quick hunger as an Advantage to heal more, but make sure to keep a stockpile of food when exploring or engaging in combat.
+- Use your quick hunger exhaustion as an Advantage to heal more, but make sure to keep a stockpile of food when exploring or engaging in combat.

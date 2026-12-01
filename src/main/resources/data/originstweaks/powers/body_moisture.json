@@ -182,7 +182,7 @@
 			]
 		}
 	},
-	"oxigen": {
+	"oxygen": {
 		"type": "origins:action_over_time",
 		"interval": 5,
 		"entity_action": {
@@ -219,7 +219,7 @@
 				},
 				{
 					"type": "origins:block_in_radius",
-					"radius": 32,
+					"radius": 8,
 					"block_condition": {
 						"type": "origins:block",
 						"block": "minecraft:conduit"
